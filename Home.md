@@ -8,10 +8,10 @@ Welcome to the vcs-lisp wiki!
 * [Function Reference Guide](Reference-Guide)
 
 # Game Modes
-* [CALC](CALC-Mode)
-* [SONG](SONG-Mode)
-* [GAME](CALC-Mode)
-* [DISC](SONG-Mode)
+* [CALC](CALC)
+* [SONG](SONG)
+* [GAME](GAME)
+* [STAX](STAX)
 
 # Implementation Details
 
