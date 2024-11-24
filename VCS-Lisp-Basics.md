@@ -46,11 +46,17 @@ When the editor opens it shows you the currently selected function ∴  Use the 
 
 You've now created VCS Lisp expression containing the (+) function! ...but no arguments. If you try to run this program now it may not return  results.
 
-Let's add two arguments to be added together. Notice that you can use the left and right buttons on the keypad to move the blue cursor between the (+) and the end of the expression. Move to the end of the expression and press "OK", then scroll the editor to the left. Going in this direction will find the numbers 0-9 in the expression editor - go ahead and add "1" by pressing OK, then go back into the editor and add "2".
+Let's add two arguments to the end of this expression:
+1. Use the left and right buttons on the keypad to move the blue cursor between the (+) and the end of the expression.
+2. Move to the end of the expression and press "OK", then scroll the editor to the left.
+    If you keep moving left you should quickly find the numbers 0-9 in the expression editor - go ahead and add "1" by pressing OK
+3. Repeat step 2 for "2".
 
 <img width="372" alt="image" src="https://github.com/user-attachments/assets/cd9034eb-a6d0-4e84-b3a3-a8e44be2fa45">
 
 At the end of this process you should have your first VCS Lisp expression ready to evaluate!
+
+
 
 # Step 3. Evaluate!
 
