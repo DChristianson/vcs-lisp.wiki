@@ -6,7 +6,7 @@ The square of a number is just that number multiplied by itself. The square of 2
 
 <img width="372" alt="image" src="https://github.com/user-attachments/assets/e112a02d-03e5-4626-9743-2340d8429c92">
 
-However, if you've been following the earlier examples you know that if you want to change this equation to compute the square of 5, or 6, or any other number you have to edit the equation twice, changing each argument to match the number you are trying to square. VCS Lisp has a way to cut that editing work in half by creating a new function.
+However, if you've been following the earlier examples you know that if you want to change this equation to compute the square of 5, or 6, or any other number you have to edit the equation twice, changing each argument to match the number you are trying to square. VCS Lisp has a way you can change both at the same time.
 
 ## Step 2. Accessing function definitions
 
@@ -24,7 +24,9 @@ Cycle to "F" and construct the following expression:
 
 <img width="806" alt="image" src="https://github.com/user-attachments/assets/1d489f5b-b194-40f5-ae50-53074d3b6259">
 
-Here we construct the expression "multiply a by a" where "a" is a special variable symbol used to represent the first argument passed to the "F" function. VCS Lisp also defines variables for the second, third and fourth arguments - "b", "c", and "d". To go beyond four arguments is also possible, but we'll cover that later.
+Here we construct the expression "multiply a by a" where "a" is a special variable symbol used to represent the first argument passed to the "F" function. By referencing it twice we have created an expression that captures the essence of the square function - multiple a number by itself. 
+
+### Note: VCS Lisp also defines variables for the second, third and fourth arguments - "b", "c", and "d". To go beyond four arguments is also possible, but we'll cover that later.
 
 ## Step 4. Call your function
 
