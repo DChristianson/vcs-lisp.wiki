@@ -1,4 +1,5 @@
 # Numeric Functions
+
 ## *
 <dl>
 <dt>Name</dt><dd>multiply</dd>
@@ -6,6 +7,7 @@
 <dt>Usage</dt><dd>(* a b)</dd>
 </dl>
 The * function computes the value of a * b.
+
 ## +
 <dl>
 <dt>Name</dt><dd>add</dd>
@@ -13,6 +15,7 @@ The * function computes the value of a * b.
 <dt>Usage</dt><dd>(+ a b)</dd>
 </dl>
 The + function computes the value of a + b.
+
 ## -
 <dl>
 <dt>Name</dt><dd>subtract</dd>
@@ -20,6 +23,7 @@ The + function computes the value of a + b.
 <dt>Usage</dt><dd>(- a b)</dd>
 </dl>
 The - function computed the value of a - b.
+
 ## /
 <dl>
 <dt>Name</dt><dd>divide</dd>
@@ -27,6 +31,7 @@ The - function computed the value of a - b.
 <dt>Usage</dt><dd>(- a b)</dd>
 </dl>
 The / function dividesvide the first argument by the second.
+
 ## %
 <dl>
 <dt>Name</dt><dd>modulo</dd>
@@ -34,7 +39,9 @@ The / function dividesvide the first argument by the second.
 <dt>Usage</dt><dd>(% a b)</dd>
 </dl>
 The % function returns the remainder of a divided by b.
+
 # Boolean Functions
+
 ## =
 <dl>
 <dt>Name</dt><dd>equals</dd>
@@ -42,6 +49,7 @@ The % function returns the remainder of a divided by b.
 <dt>Usage</dt><dd>(= a b)</dd>
 </dl>
 The equals function turns 1 if a and b are equal to each other, otherwise returns 0.
+
 ## >
 <dl>
 <dt>Name</dt><dd>greater than</dd>
@@ -49,6 +57,7 @@ The equals function turns 1 if a and b are equal to each other, otherwise return
 <dt>Usage</dt><dd>(> a b)</dd>
 </dl>
 Returns 1 if a is a value strictly greater than b, otherwise returns 0.
+
 ## <
 <dl>
 <dt>Name</dt><dd>less than</dd>
@@ -56,6 +65,7 @@ Returns 1 if a is a value strictly greater than b, otherwise returns 0.
 <dt>Usage</dt><dd>(< a b)</dd>
 </dl>
 Returns 1 if a is a value strictly less than b, otherwise returns 0.
+
 ## &
 <dl>
 <dt>Name</dt><dd>boolean and</dd>
@@ -63,6 +73,7 @@ Returns 1 if a is a value strictly less than b, otherwise returns 0.
 <dt>Usage</dt><dd>(& a b)</dd>
 </dl>
 Returns 1 if both a and b are greater than 0, otherwise returns 0.
+
 ## |
 <dl>
 <dt>Name</dt><dd>boolean or</dd>
@@ -70,6 +81,7 @@ Returns 1 if both a and b are greater than 0, otherwise returns 0.
 <dt>Usage</dt><dd>(| a b)</dd>
 </dl>
 Returns 1 if either a or b are greater than 0, otherwise returns 0.
+
 ## !
 <dl>
 <dt>Name</dt><dd>boolean not</dd>
@@ -77,7 +89,9 @@ Returns 1 if either a or b are greater than 0, otherwise returns 0.
 <dt>Usage</dt><dd>(! a)</dd>
 </dl>
 Returns 0 if a is greater than 0. Returns 1 if a is equal to 0.
+
 # List Functions
+
 ## cons
 <dl>
 <dt>Name</dt><dd>construct list pair</dd>
@@ -85,6 +99,7 @@ Returns 0 if a is greater than 0. Returns 1 if a is equal to 0.
 <dt>Usage</dt><dd>(cons a b?)</dd>
 </dl>
 This operation is used to build lists by creating list pairs. The first argument can be any data type: number, symbol, or even another list. The second argument is optional. If provided it should be another list - either the result of a cons, or a quoted list.
+
 ## car
 <dl>
 <dt>Name</dt><dd>car</dd>
@@ -92,6 +107,7 @@ This operation is used to build lists by creating list pairs. The first argument
 <dt>Usage</dt><dd>(car a)</dd>
 </dl>
 Return the first element of the first list pair.
+
 ## cdr
 <dl>
 <dt>Name</dt><dd>cdr</dd>
@@ -99,7 +115,9 @@ Return the first element of the first list pair.
 <dt>Usage</dt><dd>(cdr a)</dd>
 </dl>
 Return the second list pair of a list, or null if there are no more pairs in the list.
+
 # Game Functions
+
 ## beep
 <dl>
 <dt>Name</dt><dd>beep</dd>
@@ -107,6 +125,7 @@ Return the second list pair of a list, or null if there are no more pairs in the
 <dt>Usage</dt><dd>(beep a b)</dd>
 </dl>
 Play a musical note. The first argument is a number from 0-8 and represents a note on the musical scale. The second argument defines the duration of the note in clock ticks and can be any number from 0-999.
+
 ## stack
 <dl>
 <dt>Name</dt><dd>stack</dd>
@@ -114,6 +133,7 @@ Play a musical note. The first argument is a number from 0-8 and represents a no
 <dt>Usage</dt><dd>(stack a b)</dd>
 </dl>
 Move a disk from stack a to stack b.
+
 ## move
 <dl>
 <dt>Name</dt><dd>move object</dd>
@@ -121,6 +141,7 @@ Move a disk from stack a to stack b.
 <dt>Usage</dt><dd>(move a b c d?)</dd>
 </dl>
 Move player or ball. b = direction (up, down, left, right, xy), c = value (amount, x), d = value (momentum, y)
+
 ## size
 <dl>
 <dt>Name</dt><dd>change player size</dd>
@@ -128,6 +149,7 @@ Move player or ball. b = direction (up, down, left, right, xy), c = value (amoun
 <dt>Usage</dt><dd>(size a b?)</dd>
 </dl>
 Modify size of player
+
 ## clock
 <dl>
 <dt>Name</dt><dd>read clock</dd>
@@ -135,6 +157,7 @@ Modify size of player
 <dt>Usage</dt><dd>(clock a)</dd>
 </dl>
 Read clock.
+
 ## joystick
 <dl>
 <dt>Name</dt><dd>read joystick direction</dd>
@@ -142,6 +165,7 @@ Read clock.
 <dt>Usage</dt><dd>(joystick a)</dd>
 </dl>
 Read joystick/keypad directions. Returns a value from 1-12.
+
 ## keypad
 <dl>
 <dt>Name</dt><dd>keypad input</dd>
@@ -149,6 +173,7 @@ Read joystick/keypad directions. Returns a value from 1-12.
 <dt>Usage</dt><dd>(keypad a)</dd>
 </dl>
 Waits until a keypad controller button is pushed. Returns a value from 1-12. 
+
 ## cx
 <dl>
 <dt>Name</dt><dd>detect collision</dd>
@@ -156,7 +181,9 @@ Waits until a keypad controller button is pushed. Returns a value from 1-12.
 <dt>Usage</dt><dd>(cx)</dd>
 </dl>
 Detects collisions. Returns collision type (0 = p0/ball, 1 = p1/ball, 2 = p0/p1).
+
 # Special Functions
+
 ## @
 <dl>
 <dt>Name</dt><dd>apply</dd>
@@ -164,6 +191,7 @@ Detects collisions. Returns collision type (0 = p0/ball, 1 = p1/ball, 2 = p0/p1)
 <dt>Usage</dt><dd>(apply a b c d)</dd>
 </dl>
 Apply the list referenced by the first argument as if it were a function
+
 ## '
 <dl>
 <dt>Name</dt><dd>quote</dd>
@@ -171,6 +199,7 @@ Apply the list referenced by the first argument as if it were a function
 <dt>Usage</dt><dd>'(...)</dd>
 </dl>
 The quote symbol is used to create static lists without evaluating them as code.
+
 ## if
 <dl>
 <dt>Name</dt><dd>if</dd>
@@ -178,6 +207,7 @@ The quote symbol is used to create static lists without evaluating them as code.
 <dt>Usage</dt><dd>(if a b c)</dd>
 </dl>
 If is a special function. If the first argument is true will return the result of evaluating the second argument. Otherwise it will return the result of evaluating the third argument.
+
 ## loop
 <dl>
 <dt>Name</dt><dd>loop</dd>
@@ -185,6 +215,7 @@ If is a special function. If the first argument is true will return the result o
 <dt>Usage</dt><dd>(loop a ...)</dd>
 </dl>
 Loop is a special function the repeatedly evaluates its arguments in a loop. It will only exit if the first argument returns false.
+
 ## progn
 <dl>
 <dt>Name</dt><dd>progn</dd>
