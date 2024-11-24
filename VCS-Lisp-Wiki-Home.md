@@ -1,15 +1,13 @@
 Welcome to the vcs-lisp wiki!
 
-# Tutorials
-
-## Introduction
+# Introduction
 * [VCS Lisp Basics](VCS-Lisp-Basics)
 * [Nested Expressions](Nested-Expressions)
 * [Numbers](Numbers)
 * [User Defined Functions](User-Defined-Functions)
 * [Function Reference Guide](Reference-Guide)
 
-## Modes
+# Game Modes
 * [CALC](CALC-Mode)
 * [SONG](SONG-Mode)
 * [GAME](CALC-Mode)
