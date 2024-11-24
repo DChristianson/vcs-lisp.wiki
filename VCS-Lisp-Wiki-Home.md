@@ -3,7 +3,7 @@ Welcome to the vcs-lisp wiki!
 # Introduction
 * [VCS Lisp Basics](VCS-Lisp-Basics)
 * [Nested Expressions](Nested-Expressions)
-* [Numbers](Numbers)
+* [Numeric Expressions](Numeric-Expressions)
 * [User Defined Functions](User-Defined-Functions)
 * [Function Reference Guide](Reference-Guide)
 
