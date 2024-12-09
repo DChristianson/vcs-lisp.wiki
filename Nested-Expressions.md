@@ -4,19 +4,19 @@ This tutorial explains how to work with nested expressions. Nested expressions a
 
 We are going to start with our basic "add 1 to 2" expression and add a nested expression.
 
-First, use expression editor to change the first argument to an X (multiplication symbol).
+First, use expression editor and move to the first argument of the expression:
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/f65eedc1-a43b-4cb4-b953-dd8ad12813e1">
+<img width="183" alt="image" src="https://github.com/user-attachments/assets/d14d1b4e-677b-48e2-b171-7d50be531ec6">
 
-When you press "OK" on the keypad you will see the display change dramatically!
+Now press the DEL key followed by EXPR. You will see the display change dramatically!
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/71770a09-7d3a-479e-b299-eca638140e8b">
+<img width="157" alt="image" src="https://github.com/user-attachments/assets/53e92cba-90f0-433b-903e-c642fbeeb566">
 
-This is what happened: Any time you use a function as an argument to another function, the VCS Lisp editor will automatically create a nested expression, and will display all the arguments vertically in order to let you edit those expressions. Ultimately the result of evaluating the nested expression will be used as an argument to the original expression. 
+You've create a nested expression!. Whatever expression you create here  will supply the first argument.
 
-Using the expression editor to move, add arguments to the nested expression:
+Using the right and left keypads, fill out this expression.
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/7fbffdc9-b1a4-4410-8723-72bc4d59f77f">
+<img width="273" alt="image" src="https://github.com/user-attachments/assets/499e5ca9-b1e3-4bbd-9a5c-ff141673472d">
 
 We read this as "multiply 3 by 4, then add that value to 2".
 
@@ -26,11 +26,4 @@ If you press "eval" you should see the result... 14!
 
 Nested expressions can also be nested... as long as the VCS has memory to support. How complicated can you make your calculation?
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/542bc0ce-87dd-4ebe-87cb-ebb0232a7fa1">
-
-## Note: Deleting nested expressions
-
-Any time you change the head of an expression from a function back to a number or to the null reference, the editor automatically removes the expression. 
-
-
-
+<img width="273" alt="image" src="https://github.com/user-attachments/assets/092eaed5-d0f2-4260-b906-f331e736a4fc">
