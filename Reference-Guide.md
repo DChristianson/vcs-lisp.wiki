@@ -142,21 +142,13 @@ Move a disk from stack a to stack b.
 </dl>
 Move player or ball. b = direction (up, down, left, right, xy), c = value (amount, x), d = value (momentum, y)
 
-## size
+## shape
 <dl>
-<dt>Name</dt><dd>change player size</dd>
+<dt>Name</dt><dd>change player size and shape</dd>
 <dt>Type</dt><dd>function</dd>
 <dt>Usage</dt><dd>(size a b?)</dd>
 </dl>
-Modify size of player
-
-## clock
-<dl>
-<dt>Name</dt><dd>read clock</dd>
-<dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(clock a)</dd>
-</dl>
-Read clock.
+Modify size and shape of player
 
 ## joystick
 <dl>
