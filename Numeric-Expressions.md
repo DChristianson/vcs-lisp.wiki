@@ -2,28 +2,24 @@ The VCS Lisp expression editor lets you quickly add single digit numbers from 0-
 
 ## Step 1: create a numeric expression.
 
-Suppose you want to calculate the value of multiplying 4 by 99. Start building the equation `* 4 ...`, then for the third argument find the "#" symbol in the editor.
+Suppose you want to calculate the value of multiplying 4 by 99. Start building the equation `* 4 ...`
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/87dcbedd-7bfb-4855-965f-210e14270a13">
+<img width="183" alt="image" src="https://github.com/user-attachments/assets/06b98a89-f9b4-43e2-aaec-dcfe9d62c6eb">
 
-Clicking "OK" will create a numeric expression. This is a special expression that will allow you to quickly enter any number from 0 to 999.
+Now press the # key on the left keypad. This will create a numeric expression. This is a special expression that will allow you to quickly enter any number from 0 to 999.
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/56eeb275-4aaf-4a4b-a382-028ea653978b">
-
-Any expression with # at the head is a _numeric expression_, and editing these expressions
+<img width="235" alt="image" src="https://github.com/user-attachments/assets/2a7937b0-4fd5-44f8-9eab-01204956c532">
 
 ## Step 2: enter the numeric editor
 
-To edit the numeric expression, move the blue cursor to the right of the #, like so:
+To edit the numeric expression, move the cursor to the right of the #, like so:
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/6c241420-af1d-490a-8d97-b60631fd8756">
+<img width="235" alt="image" src="https://github.com/user-attachments/assets/43897693-c8e4-4063-b0e7-47964afd4d50">
 
-Clicking "OK" here enters the numeric editor. By entering numbers here you update the number onscreen. Every time you press "OK" a digit is added to the right side of the numeric expression, shifting all the other digits to the left. The leftmost digit is discarded.
-
-To exit the numeric editor click "back/cancel" on the keypad.
+While you have the cursor here the right keypad will automatically switch to numeric input mode. Press 9 twice to enter the number 99.
 
 ## Step 3: check your work
 
 To round out this activity, click "eval" to get the answer to this exercise!
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/0084daf7-d5e9-42a9-ba28-b243b1952e6f">
+<img width="804" alt="image" src="https://github.com/user-attachments/assets/307924a5-e846-4b63-abba-521984ed5d32">
