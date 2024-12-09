@@ -57,16 +57,14 @@ Now press the shift key "*/#/f/&"... You'll see the cursor change color and the 
 
 You can keep pressing the shift button to see all the available functions but for now, let's stick with numbers. Just type 1, then 2. Once you've done this you should have your first VCS Lisp expression ready to evaluate!
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/cd9034eb-a6d0-4e84-b3a3-a8e44be2fa45">
-
 # Step 3. Evaluate!
 
 If you've got this far, the VCS Lisp editor should contain this expression:
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/9e625081-6f95-40c8-a40b-3d59c99840ff">
+<img width="216" alt="image" src="https://github.com/user-attachments/assets/6661c811-71c7-4a3f-83ff-4816a500a1a0">
 
 Press "Eval" on the keypad... and the calculator will display the number 3.
 
-<img width="372" alt="image" src="https://github.com/user-attachments/assets/00d82856-7a95-4864-a24d-9b2d7a73a7c9">
+<img width="817" alt="image" src="https://github.com/user-attachments/assets/6f18dfa3-1047-4083-ad04-7a5d1ed1896d">
 
 Congratulations! You've just become a VCS Lisp programmer!
