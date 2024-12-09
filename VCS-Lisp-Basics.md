@@ -6,7 +6,7 @@ In VCS Lisp programs are also called "expressions" so we will often use the word
 
 We're going to be using the [Web IDE](https://dchristianson.github.io/vcs-lisp/). Let's look at the layout.
 
-![image](https://github.com/user-attachments/assets/14de83a3-69b1-4ca5-9f95-158678fee3b7)
+![image](https://github.com/user-attachments/assets/64ecb52f-b94c-4e8c-9224-78bb26fb967c)
 
 * DISPLAY - the current display mode. VCS Lisp starts in CALC mode, which is short for "calculator". For this tutorial we will be using calculator mode.
 * EDITOR - this is where you will create your first Lisp program. 
@@ -17,14 +17,15 @@ We're going to be using the [Web IDE](https://dchristianson.github.io/vcs-lisp/)
 
 This is the Lisp expression we are going to write - but before we do that first let's understand how to read it.
 
-![image](https://github.com/user-attachments/assets/df875fa9-7bf4-436c-8447-df4af3b4b0b9)
-
-* The first symbol is an VCS Lisp function, + which stands for addition. This function adds numbers together.
-* Functions are followed by arguments:
-  * The second symbol (the number 1) is the first argument.
-  * The third symbol (the number 2) is the second argument.
+<img width="186" alt="image" src="https://github.com/user-attachments/assets/146f5ec6-7244-4cc4-9ed3-02383eb26b00">
 
 All together this is how you tell VCS Lisp "add the numbers 1 and 2". 
+
+* The first symbol is the _cell_ symbol. It is used to show the start of an expression.
+* The second symbol is a VCS Lisp function, + which stands for addition. This function adds numbers together.
+* The function is then followed by two arguments
+  * The third symbol (the number 1) is the first argument to the addition function.
+  * The fourth symbol (the number 2) is the second argument to the addition function.
 
 There is one other program to look at before we start writing and that is the "null expression" . If you have the IDE open you will see this symbol in the editor:
 
@@ -34,29 +35,29 @@ The symbol ∴ is the "end of program" or  "null expression". This is also a val
 
 # Step 2. Writing a VCS Lisp expression
 
-Press the "OK" button on the left keypad to open an expression editor underneath the current (null) expression.
+To write an expression you need to use the keypads. This is what they look like:
 
-![image](https://github.com/user-attachments/assets/d1017323-8407-44bb-b42b-142c912d1a4e)
+<img width="473" alt="image" src="https://github.com/user-attachments/assets/50acb0e1-3dca-4396-8b5f-57c28e2df93f">
 
-When the editor opens it shows you the currently selected function ∴  Use the "Right" button to move over to "+" and select "OK".
-
-<img width="254" alt="image" src="https://github.com/user-attachments/assets/0314b66d-ea55-4b3a-9925-ea0c713d296f">
-
-<img width="254" alt="image" src="https://github.com/user-attachments/assets/a0bd32d1-cd1a-419b-90d3-6ad797aa5d91">
-
-You've now created VCS Lisp expression containing the (+) function! ...but no arguments. If you try to run this program now it may not return  results.
+The left keypad is used to move around in the editor while the right keypad is used to enter data. To start, press the '+' button on the right keypad - this creates the start of your expression. 
 
 Let's add two arguments to the end of this expression:
-1. Use the left and right buttons on the keypad to move the blue cursor between the (+) and the end of the expression.
-2. Move to the end of the expression and press "OK", then scroll the editor to the left.
-    If you keep moving left you should quickly find the numbers 0-9 in the expression editor - go ahead and add "1" by pressing OK
-3. Repeat step 2 for "2".
+
+First use the directional buttons on the left keypad to move the blue cursor between the (+) and the end of the expression.
+
+<img width="100" alt="image" src="https://github.com/user-attachments/assets/24bfcd64-b495-4ada-9fe2-9586a565ec12">
+<img width="38" alt="image" src="https://github.com/user-attachments/assets/fd0b764f-1797-499f-a7c5-da9c8d726a5b">
+<img width="100" alt="image" src="https://github.com/user-attachments/assets/457239eb-f420-4adb-9865-4b9b3dea784f">
+<img width="38" alt="image" src="https://github.com/user-attachments/assets/247758a7-7da0-41d3-9c02-ca5d7e77754e">
+<img width="100" alt="image" src="https://github.com/user-attachments/assets/3eeae28c-21d1-466f-90f0-87323e74e960">
+
+Now press the shift key "*/#/f/&"... You'll see the cursor change color and the right keypad will change to show numbers instead of arithmetic functions. 
+
+<img width="231" alt="image" src="https://github.com/user-attachments/assets/e634e4f4-9a20-4e6b-9efb-19afa488c2fc">
+
+You can keep pressing the shift button to see all the available functions but for now, let's stick with numbers. Just type 1, then 2. Once you've done this you should have your first VCS Lisp expression ready to evaluate!
 
 <img width="372" alt="image" src="https://github.com/user-attachments/assets/cd9034eb-a6d0-4e84-b3a3-a8e44be2fa45">
-
-At the end of this process you should have your first VCS Lisp expression ready to evaluate!
-
-
 
 # Step 3. Evaluate!
 
