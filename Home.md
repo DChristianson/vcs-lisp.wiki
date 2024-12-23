@@ -12,7 +12,7 @@ Welcome to the vcs-lisp wiki!
 * [STAX](STAX)
 * [GAME](GAME)
 
-# Festivus of Lisp
+# Festivus of VCS Lisp 2024
 * Day 1: [Pong](Pong)
 * Day 2: ???
 * Day 3: ???
