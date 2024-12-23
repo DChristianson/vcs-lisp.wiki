@@ -9,12 +9,14 @@ The Lambda function calls F with the argument 4. 4 represents the "left" directi
 # F Function
 
 This is the main game 'loop'. It consists of a sequence of commands:
-* Move Player 0 using the G Function
-* Move Player 1 using the G Function
-* MOVE the Ball in the direction of argument a
-* Call F with a new value of a:
+* Control Player 0 using the G Function
+* Control Player 1 using the G Function
+* MOVE the Ball (argument 2) in the direction of argument a
+* Recursively call F with a new value of a:
   * IF there has been a collision, use the reflected direction
   * ELSE use the value of a
+
+The program will loop infinitely through these steps.
 
 # G Function
 
