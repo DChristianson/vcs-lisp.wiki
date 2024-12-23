@@ -3,7 +3,7 @@ STAX mode lets you play a puzzle game called the Towers of Hanoi.
 <img width="802" alt="image" src="https://github.com/user-attachments/assets/f753995c-d475-450d-ad24-be7a8f1b621e" />
 
 # The Game
-Five disks are stacked on top of each other on the left side of the screen. The goal of is to move all the disks to the right side of the screen obeying the following rules:
+Five disks are stacked on top of each other on the left side of the screen. The goal is to move all the disks to the right side of the screen obeying the following rules:
 * You can move a disk to any one of three stacks: left, center and right.
 * You can only move one disk at a time.
 * You can only put a disk on top of a larger disk or the ground, never a smaller disk.
