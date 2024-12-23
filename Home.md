@@ -9,8 +9,8 @@ Welcome to the vcs-lisp wiki!
 # Game Modes
 * [CALC](CALC)
 * [SONG](SONG)
-* [GAME](GAME)
 * [STAX](STAX)
+* [GAME](GAME)
 
 # Festivus of Lisp
 * Day 1: [Pong](Pong)
