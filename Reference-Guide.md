@@ -166,17 +166,25 @@ Read joystick/keypad directions. Returns a value from 1-12.
 </dl>
 Waits until a keypad controller button is pushed. Returns a value from 1-12. 
 
-## cx
+## collide
 <dl>
 <dt>Name</dt><dd>detect collision</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(cx)</dd>
+<dt>Usage</dt><dd>(collide)</dd>
 </dl>
-Detects collisions. Returns collision type (0 = p0/ball, 1 = p1/ball, 2 = p0/p1).
+Detects collisions. Returns collision type (1 = p0/ball, 2 = p1/ball, 4 = p0/p1, 8 = ball/playfield).
+
+## reflect
+<dl>
+<dt>Name</dt><dd>compute ball direction after collision</dd>
+<dt>Type</dt><dd>function</dd>
+<dt>Usage</dt><dd>(reflect)</dd>
+</dl>
+After a collision, returns direction of ball travel .
 
 # Special Functions
 
-## @
+## apply
 <dl>
 <dt>Name</dt><dd>apply</dd>
 <dt>Type</dt><dd>special</dd>
@@ -184,7 +192,7 @@ Detects collisions. Returns collision type (0 = p0/ball, 1 = p1/ball, 2 = p0/p1)
 </dl>
 Apply the list referenced by the first argument as if it were a function
 
-## '
+## quote
 <dl>
 <dt>Name</dt><dd>quote</dd>
 <dt>Type</dt><dd>special</dd>
