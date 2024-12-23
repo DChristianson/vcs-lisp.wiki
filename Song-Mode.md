@@ -13,5 +13,6 @@ The BEEP command takes two arguments
   * 9 - buzzer
 * Argument 2 - duration
 
-
+Prev: [CALC](Calc-Mode) Mode
+Next: [STAX](Stax-Mode) Mode
 
