@@ -7,10 +7,10 @@ Welcome to the vcs-lisp wiki!
 * [User Defined Functions](User-Defined-Functions)
 
 # Game Modes
-* [CALC](CALC)
-* [SONG](SONG)
-* [STAX](STAX)
-* [GAME](GAME)
+* [CALC](Calc-Mode)
+* [SONG](Song-Mode)
+* [STAX](Stax-Mode)
+* [GAME](Game-Mode)
 
 # Festivus of VCS Lisp 2024
 * Day 1: [Pong](Pong)
