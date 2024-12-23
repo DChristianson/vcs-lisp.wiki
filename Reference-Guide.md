@@ -150,27 +150,27 @@ Move player or ball. b = direction (up, down, left, right, xy), c = value (amoun
 </dl>
 Modify size and shape of player
 
-## joystick
+## jx
 <dl>
 <dt>Name</dt><dd>read joystick direction</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(joystick a)</dd>
+<dt>Usage</dt><dd>(jx a)</dd>
 </dl>
-Read joystick/keypad directions. Returns a value from 1-12.
+Read the currently pressed keypad key. Returns a value from 1-12.
 
-## keypad
+## kx
 <dl>
 <dt>Name</dt><dd>keypad input</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(keypad a)</dd>
+<dt>Usage</dt><dd>(kx a)</dd>
 </dl>
-Waits until a keypad controller button is pushed. Returns a value from 1-12. 
+Reads a single push from the keypad. Returns a value from 1-12. 
 
-## collide
+## cx
 <dl>
 <dt>Name</dt><dd>detect collision</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(collide)</dd>
+<dt>Usage</dt><dd>(cx)</dd>
 </dl>
 Detects collisions. Returns collision type (1 = p0/ball, 2 = p1/ball, 4 = p0/p1, 8 = ball/playfield).
 
