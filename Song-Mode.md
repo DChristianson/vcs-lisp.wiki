@@ -2,7 +2,9 @@ Song mode shows a musical scale. Any note played using the Lisp BEEP command wil
 
 <img width="798" alt="image" src="https://github.com/user-attachments/assets/69a4c0b3-17e9-41e2-a9e7-7f2532912a61" />
 
-# BEEP
+# Commands
+
+## BEEP
 
 The BEEP command takes two arguments
 * Argument 1 - which sound to play
