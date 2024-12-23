@@ -31,7 +31,7 @@ The fundamental data structure in vcs-lisp is the cell.
  - Pairs have a head (car) and tail (cdr). 
   - The head can contain either a symbol or a reference to another cell
   - The tail must be a reference to another pair or the null reference
- - Numbers are 3 digit binary coded decimals. 
+ - Numbers are a special type of pair that repurposes the car and cdr to encode a 3 digit decimal number.
 
 The cell concept is borrowed directly from [PicoLisp](https://picolisp.com) but resized to live in the world of Atari 2600:
 
