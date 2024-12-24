@@ -14,7 +14,7 @@ Welcome to the vcs-lisp wiki!
 
 # Festivus of VCS Lisp 2024
 * Day 1: [Pong](Pong)
-* Day 2: ???
+* Day 2: [Piano](Piano)
 * Day 3: ???
 * Day 4: ???
 * Day 5: ???
