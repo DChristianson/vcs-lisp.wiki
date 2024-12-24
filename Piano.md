@@ -4,7 +4,7 @@ This program lets you play notes using keypad controller 0 and VCS Lisp's BEEP c
 
 
 # Program Listing
-This program runs in all modes, but was built to demonstrate [MUSIC](MUSIC-Mode) mode.
+This program runs in all modes, but was built to demonstrate [SONG](SONG-Mode) mode.
 
 ## Lambda
 
