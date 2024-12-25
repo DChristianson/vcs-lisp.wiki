@@ -12,7 +12,7 @@ Five disks are stacked on top of each other on the left side of the screen. The 
 * You can only move one disk at a time.
 * You can only put a disk on top of a larger disk or the ground, never a smaller disk.
 
-The keypad controls require you to press two keys in sequence to move a disk between the stacks. The order you press the keys doesn't matter, whichever is the smallest disk is moved.
+The keypad controls require you to press two keys in sequence to move a disk between the stacks. The order you press the keys doesn't matter, whichever is the smallest disk is moved to the appropriate stack.
 
 * Press the 1 key and the 2 key: moves the smallest disk between the leftmost stack and the center stack. 
 * Press the 1 key and the 3 key: moves the smallest disk between the leftmost stack and the rightmost stack.
