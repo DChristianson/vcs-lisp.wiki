@@ -16,7 +16,7 @@ Welcome to the vcs-lisp wiki!
 * Day 1: [Pong](Pong)
 * Day 2: [Piano](Piano)
 * Day 3: [Towers of Hanoi](Towers-of-Hanoi)
-* Day 4: ???
+* Day 4: [Track and Field](Track-and-Field)
 * Day 5: ???
 * Day 6: ???
 * Day 7: ???
