@@ -6,15 +6,16 @@ This program lets you play notes using keypad controller 0 and VCS Lisp's BEEP c
 # Program Listing
 This program demonstrates [SONG](SONG-Mode) mode.
 
-<img width="391" alt="image" src="https://github.com/user-attachments/assets/833928ad-5e0e-4eeb-8ee0-03566eda4f75" />
+![image](https://github.com/user-attachments/assets/88ecb177-68e7-4ace-a6c4-38532fe31bc8)
 
 
 ## Lambda
 
-Lambda uses the loop function to repeatedly call "F" with the results of reading keypad 0. Loop is a special function which will repeat as long as the first argument is true (non zero). 
+This program uses the loop function to repeatedly call "BEEP" with the results of reading keypad 0. Loop is a special function which will repeat as long as the first argument is true (non zero). 
 
-## F
+The "KEYS" command reads keypad input and returns a number 1-12 depending on which key is pressed. It takes two arguments:
 
-The F function uses "?" (the IF function) to only play a note if there is no key press, which reduces the window of time to react to input.
+* The first argument identifies which controller to read input from.
+* The second argument determines whether or not to wait for that input. If given the number 0 it returns immediately with the value 0 even if no key has been pressed. Otherwise it will wait indefinitely and return a number 1-12.
 
 Prev Listing: [Pong](Pong), Next Listing: [Towers of Hanoi](Towers-of-Hanoi)
