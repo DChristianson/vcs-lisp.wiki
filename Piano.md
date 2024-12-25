@@ -15,3 +15,5 @@ Lambda uses the loop function to repeatedly call "F" with the results of reading
 ## F
 
 The F function uses "?" (the IF function) to only play a note if there is no key press, which reduces the window of time to react to input.
+
+Prev: [Pong](Pong) Next: [Piano](Piano)
