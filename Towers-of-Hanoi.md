@@ -29,6 +29,6 @@ Lambda uses a loop similar to the [Piano](Piano) example, but this time it uses 
 
 ## F
 
-The F function is used to capture the input to the SWAP function using the KEYS command. However the SWAP function numbers the stacks 0, 1, and 2 - not 1, 2, 3. Therefore the DEC (-1) function is used in conjunction with KEYS. DEC is a function that subtracts 1 from its argument, so 1, 2, 3 becomes 0, 1, 2.
+The F function is used to capture input to the SWAP function from the keypad. SWAP is a STAX-specific function that can perform stack moves in accordance with the rules of the game. However the SWAP function numbers the stacks 0, 1, and 2 - not 1, 2, 3. Therefore the DEC (-1) function is used in conjunction with KEYS. DEC is a function that subtracts 1 from its argument, so 1, 2, 3 becomes 0, 1, 2.
 
 Prev Listing: [Piano](Piano), Next Listing: [Squirrel Race](Squirrel-Race)
