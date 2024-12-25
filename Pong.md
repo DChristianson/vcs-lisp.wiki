@@ -27,4 +27,4 @@ The program will loop infinitely through these steps.
 
 This is the player control function. It consists of a single MOVE instruction that reads the current keypad/joystick direction using the JX command.
 
-Next: [Piano](Piano)
+Next Listing: [Piano](Piano)
