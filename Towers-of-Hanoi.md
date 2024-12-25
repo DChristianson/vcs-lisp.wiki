@@ -1,10 +1,11 @@
-Festivus of VCS Lisp Day 3: Towers of Hanoi
+This program uses keypad controller 0 to play a puzzle game called the Towers of Hanoi.
+
 
 <img width="782" alt="image" src="https://github.com/user-attachments/assets/2d72f98b-2c11-42f5-8185-33e73d6f489d" />
 
 # The Game
 
-By running this program in [STAX](STAX-Mode) mode, you can use the keypad to play the Towers of Hanoi.
+This program demonstrates [STAX](STAX-Mode) mode.
 
 Five disks are stacked on top of each other on the left side of the screen. The goal is to move all the disks to the right side of the screen obeying the following rules:
 
@@ -28,6 +29,6 @@ Lambda uses a loop similar to the [Piano](Piano) example, but this time it uses 
 
 ## F
 
-The F function is used to capture the input to the SWAP function using the KEYS command, similar to the [Piano](Piano) example. However the SWAP function numbers the stacks 0, 1, and 2 - not 1, 2, 3. Therefore the DEC (-1) function is used in conjunction with KEYS. DEC is a function that subtracts 1 from its argument, so 1, 2, 3 becomes 0, 1, 2.
+The F function is used to capture the input to the SWAP function using the KEYS command. However the SWAP function numbers the stacks 0, 1, and 2 - not 1, 2, 3. Therefore the DEC (-1) function is used in conjunction with KEYS. DEC is a function that subtracts 1 from its argument, so 1, 2, 3 becomes 0, 1, 2.
 
 Prev: [Piano](Piano)
