@@ -1,0 +1,31 @@
+Festivus of VCS Lisp Day 3: Towers of Hanoi
+
+<img width="388" alt="image" src="https://github.com/user-attachments/assets/f45ca4c3-d458-4fd1-a42d-9d8884354687" />
+
+# The Game
+
+By running this program in [STAX](STAX-Mode) mode, you can use the keypad to play the Towers of Hanoi.
+
+Five disks are stacked on top of each other on the left side of the screen. The goal is to move all the disks to the right side of the screen obeying the following rules:
+
+* You can move a disk to any one of three stacks: left, center and right.
+* You can only move one disk at a time.
+* You can only put a disk on top of a larger disk or the ground, never a smaller disk.
+
+The keypad controls require you to press two keys in sequence to move a disk between the stacks. The order you press the keys doesn't matter, whichever is the smallest disk is moved.
+
+* Press the 1 key and the 2 key: moves the smallest disk between the leftmost stack and the center stack. 
+* Press the 1 key and the 3 key: moves the smallest disk between the leftmost stack and the rightmost stack.
+* Press the 2 key and the 3 key: moves the smallest disk between the center stack and the rightmost stack.
+
+# Program Listing
+
+## Lambda Function
+
+Lambda uses a loop similar to the [Piano](Piano) example, but this time it uses that loop to call the F function two times.
+
+## F Function
+
+The F function is used to capture the input to the SWAP function using the KEYS command, similar to the [Piano](Piano) example. However the SWAP function numbers the stacks 0, 1, and 2 - not 1, 2, 3. Therefore the DEC (-1) function is used in conjunction with KEYS. DEC is a function that subtracts 1 from its argument, so 1, 2, 3 becomes 0, 1, 2.
+
+Prev: [Piano](Piano)
