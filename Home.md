@@ -15,7 +15,7 @@ Welcome to the vcs-lisp wiki!
 # Festivus of VCS Lisp 2024
 * Day 1: [Pong](Pong)
 * Day 2: [Piano](Piano)
-* Day 3: ???
+* Day 3: [Towers of Hanoi](Towers-of-Hanoi)
 * Day 4: ???
 * Day 5: ???
 * Day 6: ???
