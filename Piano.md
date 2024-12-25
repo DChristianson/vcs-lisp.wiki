@@ -1,7 +1,6 @@
-Festivus of VCS Lisp Day 2: Piano
-
 This program lets you play notes using keypad controller 0 and VCS Lisp's BEEP command.
 
+<img width="782" alt="image" src="https://github.com/user-attachments/assets/fe2cb4ba-d08f-4226-8718-d9f78f828bfa" />
 
 
 # Program Listing
