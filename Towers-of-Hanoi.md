@@ -31,4 +31,4 @@ Lambda uses a loop similar to the [Piano](Piano) example, but this time it uses 
 
 The F function is used to capture the input to the SWAP function using the KEYS command. However the SWAP function numbers the stacks 0, 1, and 2 - not 1, 2, 3. Therefore the DEC (-1) function is used in conjunction with KEYS. DEC is a function that subtracts 1 from its argument, so 1, 2, 3 becomes 0, 1, 2.
 
-Prev: [Piano](Piano)
+Prev Listing: [Piano](Piano)
