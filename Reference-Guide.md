@@ -162,9 +162,9 @@ Read the currently pressed keypad key. Returns a value from 1-12.
 <dl>
 <dt>Name</dt><dd>keypad input</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(kx a)</dd>
+<dt>Usage</dt><dd>(kx a b)</dd>
 </dl>
-Reads a single push from the keypad. Returns a value from 1-12. 
+Reads a single push from the keypad. When a key has been pressed it returns a value from 1-12. If the second argument is 0, will return immediately with the value 0 if no key has been pressed. If the second argument is nonzero, this function will wait until it sees a keypress.
 
 ## cx
 <dl>
