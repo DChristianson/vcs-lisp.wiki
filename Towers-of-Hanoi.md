@@ -15,9 +15,9 @@ Five disks are stacked on top of each other on the left side of the screen. The 
 
 The keypad controls require you to press two keys in sequence to move a disk between the stacks. The order you press the keys doesn't matter, whichever is the smallest disk is moved to the appropriate stack.
 
-* Press the 1 key and the 2 key: moves the smallest disk between the leftmost stack and the center stack. 
-* Press the 1 key and the 3 key: moves the smallest disk between the leftmost stack and the rightmost stack.
-* Press the 2 key and the 3 key: moves the smallest disk between the center stack and the rightmost stack.
+* Press the 1 key and the 2 key (in any order, but not at the same time): move the smallest disk between the leftmost stack and the center stack. 
+* Press the 1 key and the 3 key (in any order, but not at the same time): move the smallest disk between the leftmost stack and the rightmost stack.
+* Press the 2 key and the 3 key (in any order, but not at the same time): move the smallest disk between the center stack and the rightmost stack.
 
 # Program Listing
 
