@@ -4,3 +4,11 @@
 # Program Listing
 
 <img width="438" alt="image" src="https://github.com/user-attachments/assets/6ea9861d-eef7-4728-b8af-61404dc7fc4f" />
+
+## Lambda
+The Lambda function moves the players into their start positions before looping. During the loop it calls the SHAPE/SIZE command to change spritesets from "Pong" to "Squirrels". This is done as the "loop" test condition - purely to save space.
+
+## F 
+The F function handles keyboard input, moving the players right if they hit a key.
+
+Prev Listing: [Towers of Hanoi](Towers-of-Hanoi)
