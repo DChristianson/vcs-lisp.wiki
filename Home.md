@@ -17,7 +17,7 @@ Welcome to the vcs-lisp wiki!
 * Day 2: [Piano](Piano)
 * Day 3: [Towers of Hanoi](Towers-of-Hanoi)
 * Day 4: [Squirrel Race](Squirrel-Race)
-* Day 5: ???
+* Day 5: [Guessing Game](Guessing-Game)
 * Day 6: ???
 * Day 7: ???
 
