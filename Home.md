@@ -13,6 +13,9 @@ Welcome to the vcs-lisp wiki!
 * [GAME](Game-Mode)
 
 # Festivus of VCS Lisp 2024
+
+7 days worth of example programs to educate and amuse.
+
 * Day 1: [Pong](Pong)
 * Day 2: [Piano](Piano)
 * Day 3: [Towers of Hanoi](Towers-of-Hanoi)
