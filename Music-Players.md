@@ -27,5 +27,3 @@ This function plays music by evaluating a function supplied as an input. Instead
 Try inputting new functions! Just note that any variable referenced in a quoted expression is not evaluated until the APPLY operator is provided (if you are familiar with programming languages, VCS Lisp does not have closures).
 
 You'll also note this program slows down as it runs - this is because the multiply operator was implemented in a highly simplified way and larger numbers take longer and longer to multiply together.
-
-￼
