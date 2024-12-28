@@ -40,6 +40,14 @@ The / function dividesvide the first argument by the second.
 </dl>
 The % function returns the remainder of a divided by b.
 
+## dec
+<dl>
+<dt>Name</dt><dd>decrement</dd>
+<dt>Type</dt><dd>function</dd>
+<dt>Usage</dt><dd>(dec a)</dd>
+</dl>
+The dec function subtracts 1 from its argument. It is shorthand for (- a 1).
+
 # Boolean Functions
 
 ## =
@@ -142,35 +150,35 @@ Move a disk from stack a to stack b.
 </dl>
 Move player or ball. b = direction (up, down, left, right, xy), c = value (amount, x), d = value (momentum, y)
 
-## shape
+## sqrl
 <dl>
-<dt>Name</dt><dd>change player size and shape</dd>
+<dt>Name</dt><dd>change player shape</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(size a b?)</dd>
+<dt>Usage</dt><dd>(sqrl a)</dd>
 </dl>
-Modify size and shape of player
+Setting the value of a to true turns on "squirrel mode": when in game mode, the paddles will be replaced by squirrels.
 
-## jx
+## joystick
 <dl>
 <dt>Name</dt><dd>read joystick direction</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(jx a)</dd>
+<dt>Usage</dt><dd>(joystick a)</dd>
 </dl>
 Read the currently pressed keypad key. Returns a value from 1-12.
 
-## kx
+## keys
 <dl>
 <dt>Name</dt><dd>keypad input</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(kx a b)</dd>
+<dt>Usage</dt><dd>(keys a b)</dd>
 </dl>
 Reads a single push from the keypad. When a key has been pressed it returns a value from 1-12. If the second argument is 0, will return immediately with the value 0 if no key has been pressed. If the second argument is nonzero, this function will wait until it sees a keypress.
 
-## cx
+## collide
 <dl>
 <dt>Name</dt><dd>detect collision</dd>
 <dt>Type</dt><dd>function</dd>
-<dt>Usage</dt><dd>(cx)</dd>
+<dt>Usage</dt><dd>(collide)</dd>
 </dl>
 Detects collisions. Returns collision type (1 = p0/ball, 2 = p1/ball, 4 = p0/p1, 8 = ball/playfield).
 
