@@ -7,7 +7,7 @@ In its day Atari marketed and sold a version of the Basic programming language, 
 * The machine has very little memory even compared to contemporary home computers: only 128 bytes of RAM, and early game cartridges like __Basic Programming__ only had 4K addressable ROM. These limits would be only be raised later with expansions built into the game cartridges themselves.
 * The machine has no built-in support for displaying text or even a way to buffer screen data; any program written for the machine has to be prepared to programatically draw all graphics, line by line using the TIA (Television Interface Adapter). This process is called "Racing the Beam".
 
-The __Lisp Programming__ cartridge is built to target the same 4K ROM size as the original __Basic Programming__ cartridge. So it has some limitations in turn:
+The __Lisp Programming__ cartridge is built to target the same 4K cartridge format as Atari's original __Basic Programming__ cartridge, so it also has some limitations:
 
  * Programs are limited to just 32 "cells" - just enough to create some clever behaviors from simple logical expressions.
  * Stack height is limited to just about 32 bytes, enough for just a few levels of function calls in a language that encourages function calls and recursive function calls in particular. Optimizations are employed to allow tail recursion.
