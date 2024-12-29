@@ -8,6 +8,7 @@ This program demonstrates [SONG](SONG-Mode) mode.
 
 ![image](https://github.com/user-attachments/assets/88ecb177-68e7-4ace-a6c4-38532fe31bc8)
 
+Play it on github.io: [Piano](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIobG9vcCAoYmVlcCAoa3ggMCAxKSAzKSkiLCJmIjoiIiwiZyI6IiIsImgiOiIifSwibW9kZSI6InNvbmcifQ==)
 
 ## Lambda
 
