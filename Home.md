@@ -23,6 +23,8 @@ Welcome to the vcs-lisp wiki!
 * Day 5: [Guessing Game](Guessing-Game)
 * Day 6: [Music Players](Music-Players)
 * Day 7: [Flappy Pong](Flappy-Pong)
+* Bonus: [Hanoi Solved](Hanoi-Solved)
+* Bonus: [Squirrel Tag](Squirrel-Tag)
 
 # Further Reading
 
