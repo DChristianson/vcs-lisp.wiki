@@ -7,6 +7,8 @@ This program runs in [GAME](GAME-Mode) mode.
 
 <img width="806" alt="image" src="https://github.com/user-attachments/assets/f68e3b45-5fce-4263-9362-a99a2d26e725" />
 
+Play it on github.io: [VCS Lisp Pong](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIoZiA0KSIsImYiOiIocHJvZ24gKGcgMCkgKGcgMSkgKG1vdmUgMiBhKSAoZiAoaWYgKGN4KSAocmVmbGVjdCkgYSkpKSIsImciOiIobW92ZSBhIChqeCBhKSkiLCJoIjoiIn0sIm1vZGUiOiJnYW1lIn0=)
+
 ## Lambda Function
 
 The Lambda function calls F with the argument 4. 4 represents the "left" direction on the keypad, which will send the ball to the left.
