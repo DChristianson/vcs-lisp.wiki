@@ -125,3 +125,18 @@ eval_env   = FP+3  previous eval_next
 eval_frame = FP+0  prog list ...(arg1 arg2) ==> replace with (arg2...)
         SP = FP-1  ... top of stack
 ```
+
+### Memory Allocation and Garbage Collection
+
+Originally, the cons operation was not implemented and garbage collection only had to deal with users editing expressions, done via depth first traversal of free'd cells. 
+
+With cons came the need to have garbage collection while the program is running. What's been implemented is incredibly primitive:
+
+* We don't try to analyze the stack only do a major GC on program exit back to the editor.
+* Walk backwards through the heap, checking each cell to see if any other cell references it, or if it is referenced as a user defined function.
+* If a reference is found, move on to check the next cell.
+* If no references are found, free the cell and *start the entire process over at the back end of the heap*. 
+* Since this is the Atari 2600 - any time you complete a check/free operation, take a break to draw the screen.
+* Once the top of the heap has been checked, return control back to the editor.
+
+This method uses a *lot* of cycles but very few instructions and very little RAM.
