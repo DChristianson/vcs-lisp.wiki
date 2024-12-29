@@ -2,7 +2,7 @@ This is a VCS Lisp "demake" of a popular homebrew game called Pac-Line. The "gam
 
 # Program listing
 
-Note the game is very short on space and relies on the "SHAPE/SIZE" command already having been called (the program takes up too much space to call it during the normal run). If you don't call it you'll be playing "Paddle Tag".
+Note the game is very short on space and relies on the "Squirrel Mode" command already having been called (the program takes up too much space to call it during the normal run). If you don't call it you'll be playing "Paddle Tag".
 
 ## Setup:
 
