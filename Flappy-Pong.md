@@ -4,7 +4,7 @@ This is a VCS Lisp demake of Flappy Bird: hold a keypad key down to keep the bal
 
 # Program Listing
 
-![image](https://github.com/user-attachments/assets/1576b087-51af-4f66-be12-a37af28d18aa)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/1576b087-51af-4f66-be12-a37af28d18aa"/>
  
 Play it on github.io: [Flappy Pong](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIobG9vcCBcbiAgIChtb3ZlIDEgKG1vdmUgMCA0KSkgXG4gICAoaWYgKGN4KSAoYmVlcCA5IDQpKVxuICAgKG1vdmUgMiAoaWYgKGp4IDApIDIgOCkpXG4pIiwiZiI6IiIsImciOiIiLCJoIjoiIn0sIm1vZGUiOiJnYW1lIn0=)
 
