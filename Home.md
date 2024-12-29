@@ -2,15 +2,17 @@ Welcome to the vcs-lisp wiki!
 
 VCS Lisp is an implementation of the Lisp programming language for the Atari 2600, a second generation home video game console. 
 
-In its day Atari marketed and sold a version of the Basic programming language, but there were some limits:
+In its day Atari marketed and sold a version of the Basic programming language, but there were limits:
 
 * The machine has very little memory even compared to contemporary home computers: only 128 bytes of RAM, and early game cartridges like __Basic Programming__ only had 4K addressable ROM. These limits would be only be raised later with expansions built into the game cartridges themselves.
-* The machine has no built-in support for displaying text or even a way to buffer screen data; any program written for the machine has to be prepared to programatically draw all graphics, line by line using the TIA (Television Interface Adapter.
+* The machine has no built-in support for displaying text or even a way to buffer screen data; any program written for the machine has to be prepared to programatically draw all graphics, line by line using the TIA (Television Interface Adapter). This process is called "Racing the Beam".
 
 The __Lisp Programming__ cartridge is built to target the same 4K ROM size as the original __Basic Programming__ cartridge. So it has some limitations in turn:
 
- * In order to match the capabilities of TIA graphics, VCS Lisp has its own way of visually displaying and editing program cells that differs from conventional Lisp.
- * Programs are limited to just 32 "cells" - enough to create clever behaviors from simple Lisp expressions.
+ * Programs are limited to just 32 "cells" - just enough to create some clever behaviors from simple logical expressions.
+ * Stack height is limited to just about 32 bytes, enough for just a few levels of function calls in a language that encourages function calls and recursive function calls in particular. Optimizations are employed to allow tail recursion.
+ * In order to match the capabilities of TIA graphics, VCS Lisp has its "beam racing" way of displaying and editing programs that differs from conventional Lisp notation.
+ * Passing functional expressions as data and list creation and processing are supported - but have to navigate the extreme memory limits.
 
 # Introduction
 * [VCS Lisp Basics](VCS-Lisp-Basics)
