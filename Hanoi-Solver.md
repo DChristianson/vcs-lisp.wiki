@@ -6,4 +6,4 @@ This is a tail recursive solver for the Towers of Hanoi puzzle mode. It continuo
 
 Play it on github.io: [Hanoi Solved](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIoZiAxKSIsImYiOiIocHJvZ24gKGegICglICgrIGEgYSkgMykpIChmICgrIGEgMSkpKSIsImciOiIoaWYgYSAoc3dhcCAwIGEpIChzd2FwIDEgMikpIiwiaCI6IiJ9LCJtb2RlIjoic3RheCJ9)
 
-Prev Listing: [Flappy Pong](Flappy-Pong)
+Prev Listing: [Flappy Pong](Flappy-Pong), Next Listing: [Squirrel Tag](Squirrel-Tag)
