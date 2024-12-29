@@ -5,6 +5,8 @@
 
 <img width="438" alt="image" src="https://github.com/user-attachments/assets/6ea9861d-eef7-4728-b8af-61404dc7fc4f" />
 
+Play it on github.io: [Squirrel Race](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIocHJvZ24gKG1vdmUgMCAwIDIwKSAobW92ZSAxIDAgNCkgKGxvb3AgKHNoYXBlIDEpIChmIDApIChmIDEpKSIsImYiOiIobW92ZSBhICgmIChreCBhIDApIDYpKSIsImciOiIiLCJoIjoiIn0sIm1vZGUiOiJnYW1lIn0=)
+
 ## Lambda
 The Lambda function moves the players into their start positions before looping. During the loop it calls the SHAPE/SIZE command to change spritesets from "Pong" to "Squirrels". This is done as the "loop" test condition - purely to save space.
 
