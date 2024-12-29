@@ -16,4 +16,4 @@ This version "plays" the key pressed by the first player before the second playe
 
 Play it on github.io: [Musical Guessing Game](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIoZiAwIDEpIiwiZiI6Iihwcm9nblxuICAoYmVlcCAoZyAoYmVlcCAoa3ggYSAxKSAzKSAoa3ggYiAxKSkgNClcbiAgKGYgYiBhKSkiLCJnIjoiKGlmICg9IGEgYikgYSA5KSIsImgiOiIifSwibW9kZSI6ImNhbGMifQ==)
 
-Prev Listing: [Squirrel Race](Squirrel-Race), Next Listing: (Music Players)[Music-Players]
+Prev Listing: [Squirrel Race](Squirrel-Race), Next Listing: [Music Players](Music-Players)
