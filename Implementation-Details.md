@@ -130,7 +130,7 @@ eval_frame = FP+0  prog list ...(arg1 arg2) ==> replace with (arg2...)
 
 Originally, the cons operation was not implemented and garbage collection only had to deal with users editing expressions, done via depth first traversal of free'd cells. 
 
-With cons came the need to have garbage collection while the program is running. What's been implemented is incredibly primitive:
+With cons came the need to have garbage collection due to the actions of the running program. What's been implemented is mark/sweep - only without the marking (sweep/sweep?):
 
 * We don't try to analyze the stack only do a major GC on program exit back to the editor.
 * Walk backwards through the heap, checking each cell to see if any other cell references it, or if it is referenced as a user defined function.
