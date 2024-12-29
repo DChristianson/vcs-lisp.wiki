@@ -8,4 +8,4 @@ This is a VCS Lisp demake of Flappy Bird: hold a keypad key down to keep the bal
  
 Play it on github.io: [Flappy Pong](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIobG9vcCBcbiAgIChtb3ZlIDEgKG1vdmUgMCA0KSkgXG4gICAoaWYgKGN4KSAoYmVlcCA5IDQpKVxuICAgKG1vdmUgMiAoaWYgKGp4IDApIDIgOCkpXG4pIiwiZiI6IiIsImciOiIiLCJoIjoiIn0sIm1vZGUiOiJnYW1lIn0=)
 
-Prev Listing: [Music Players](Music-Players), Next Listing: [Hanoi Solver](Hanoi-Solver)
+Prev Listing: [Music Players](Music-Players), Next Listing: [Hanoi Solved](Hanoi-Solved)
