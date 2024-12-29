@@ -23,6 +23,8 @@ The keypad controls require you to press two keys in sequence to move a disk bet
 
 <img width="388" alt="image" src="https://github.com/user-attachments/assets/f45ca4c3-d458-4fd1-a42d-9d8884354687" />
 
+Play it on github.io: [Towers of Hanoi](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIobG9vcCAxIChzd2FwIChmKSAoZikpKSIsImYiOiIoZGVjIChreCAwIDEpKSIsImciOiIiLCJoIjoiIn0sIm1vZGUiOiJzdGF4In0=)
+
 ## Lambda
 
 Lambda uses a loop similar to the [Piano](Piano) example, but this time it uses that loop to call the F function two times.
