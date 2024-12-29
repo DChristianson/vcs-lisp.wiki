@@ -22,7 +22,7 @@ Welcome to the vcs-lisp wiki!
 * Day 4: [Squirrel Race](Squirrel-Race)
 * Day 5: [Guessing Game](Guessing-Game)
 * Day 6: [Music Players](Music-Players)
-* Day 7: ???
+* Day 7: [Flappy Pong](Flappy-Pong)
 
 # Further Reading
 
