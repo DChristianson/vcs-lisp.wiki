@@ -14,4 +14,4 @@ Note the game is very short on space and relies on the "Squirrel Mode" command a
  
 Play it on github.io: [Squirrel Tag!](https://dchristianson.github.io/vcs-lisp/#eyJwcm9qZWN0IjoiIiwiZnVuY3Rpb25zIjp7InJlcGwiOiIoZiA2IDQpXG4iLCJmIjoiKGYgKGcgMCBhKSAoZyAxIGIpIChiZWVwIChjeCkgMSkpIiwiZyI6IihpZiAoa3ggYSAwKSAoLSAxMCBiKSAobW92ZSBhIGIpKSIsImgiOiIifSwibW9kZSI6ImdhbWUifQ==) (loads main game -  Squirrel spriteset requires executing the size/shape setup)
 
-Prev Listing: [Hanoi Solver](Hanoi-Solver)
+Prev Listing: [Hanoi Solved](Hanoi-Solved)
