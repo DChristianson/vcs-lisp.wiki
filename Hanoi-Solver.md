@@ -1,4 +1,4 @@
-This is a tail recursive solver for the Towers of Hanoi puzzle mode. It continuously moves the disks between all stacks.
+This is a tail recursive solver for the Towers of Hanoi puzzle mode. It continuously moves the disks between the rightmost, center and leftmost stacks.
 
 # Program Listing
 
