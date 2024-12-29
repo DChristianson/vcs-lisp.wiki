@@ -14,7 +14,7 @@ Play it on github.io: [Music Player](https://dchristianson.github.io/vcs-lisp/#e
 
 This function takes two notes input by the user, then plays them backwards. It does this by building a list of notes dynamically using CONS ("construct").
  
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/917ec9f8-4c3d-499d-bc4d-405e77dd3414"/>
+<img width="438" alt="image" src="https://github.com/user-attachments/assets/917ec9f8-4c3d-499d-bc4d-405e77dd3414"/>
 
 Note about CONS: if you call CONS too much you will run out of space and the program will reset. Calling CONS causes space to be allocated from the heap - which only has room for 32 "cells" of program. At the end of the program run (or if you reset) that space will be recovered - but not while the program is running. 
 
