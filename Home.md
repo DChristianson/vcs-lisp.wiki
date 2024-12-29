@@ -9,10 +9,11 @@ In its day Atari marketed and sold a version of the Basic programming language, 
 
 The __Lisp Programming__ cartridge is built to target the same 4K cartridge format as Atari's original __Basic Programming__ cartridge, so it also has some limitations:
 
- * Programs are limited to just 32 "cells" - just enough to create some clever behaviors from simple logical expressions.
- * Stack height is limited to just about 32 bytes, enough for just a few levels of function calls in a language that encourages function calls and recursive function calls in particular. Optimizations are employed to allow tail recursion.
+ * Programs are limited to just 32 Lisp "cells" - just enough to create some clever behaviors from simple logical expressions.
+ * Stack height is limited to just about 32 bytes - enough for just a few levels of function calls in a language that encourages function calls and recursive function calls in particular. Optimizations are employed to allow infinite tail recursion.
  * In order to match the capabilities of TIA graphics, VCS Lisp has its "beam racing" way of displaying and editing programs that differs from conventional Lisp notation.
- * Passing functional expressions as data and list creation and processing are supported - but have to navigate the extreme memory limits.
+ * List creation and processing are supported - but memory management is constrained to only happen at specific times.
+ * Passing of functions as arguments is supported - but closures are not.
 
 # Introduction
 * [VCS Lisp Basics](VCS-Lisp-Basics)
