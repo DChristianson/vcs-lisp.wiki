@@ -1,17 +1,16 @@
 Welcome to the vcs-lisp wiki!
 
-VCS Lisp is an implementation of the Lisp programming language for the Atari 2600, a second generation home video game console. 
+__Lisp Programming__ is an implementation of the Lisp programming language for the Atari 2600 (aka the Atari Video Computer System), a second generation home video game console. 
+targets the same 4K cartridge format as , with the following limitations.
 
-In its day Atari marketed and sold a version of the Basic programming language, but there were limits:
+ * All code must execute within the machine's native 128 _bytes_ of RAM
+ * The VCS has limited support for displaying text or bitmap graphics. All graphics must be drawn line by line ("beam racing"). 
+ * ROM size must not exceed the 4K used by Atari's original __Basic Programming__ cartridge.
 
-* The machine has very little memory even compared to contemporary home computers: only 128 bytes of RAM, and early game cartridges like __Basic Programming__ only had 4K addressable ROM. These limits would be only be raised later with expansions built into the game cartridges themselves.
-* The machine has no built-in support for displaying text or even a way to buffer screen data; any program written for the machine has to be prepared to programatically draw all graphics, line by line using the TIA (Television Interface Adapter). This process is called "Racing the Beam".
-
-The __Lisp Programming__ cartridge is built to target the same 4K cartridge format as Atari's original __Basic Programming__ cartridge, so it also has some limitations:
-
- * Programs are limited to just 32 Lisp "cells" - just enough to create some clever behaviors from simple logical expressions.
- * Stack height is limited to just about 32 bytes - enough for just a few levels of function calls in a language that encourages function calls and recursive function calls in particular. Optimizations are employed to allow infinite tail recursion.
- * In order to match the capabilities of TIA graphics, VCS Lisp has its own "beam racing" way of displaying and editing programs that differs from conventional Lisp notation.
+This has resulted in a reduced feature set:
+ * Programs are limited to just 32 Lisp "cells".
+ * Stack height is limited to just about 32 bytes. Tail recursion optimization allows programs to recurse infinitely.
+ * A custom Lisp notation was developed to match machine's display constraints.
  * List creation is supported - but fully automatic garbage collection is not.
  * Passing of functions as arguments is supported - but closures are not.
 
