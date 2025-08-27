@@ -1,4 +1,18 @@
+### Design Constraints
 
+VCS Lisp was built to fit within the design constraints of early Atari 2600 cartridges (i.e. without the benefit of having additional RAM or ROM built into the cartridge)
+
+ * User programs must execute using the machine's native 128 _bytes_ of RAM. 
+ * The VCS has limited support for displaying text or bitmap graphics. All graphics must be drawn one line at a time in sync with the graphics hardware ("beam racing"). 
+ * The entire language and development environment had to be implemented in 4K of ROM, the same amount used by Atari's original __Basic Programming__ cartridge.
+
+This has resulted in a reduced feature set:
+
+ * Programs are limited to just 32 Lisp "cells".
+ * Stack height is limited to just about 32 bytes. Tail recursion optimization allows programs to recurse infinitely.
+ * A custom Lisp notation was developed to match the Atari's display constraints.
+ * List creation is supported - but fully automatic garbage collection is not.
+ * Passing of functions as arguments is supported - but closures are not.
 
 ### Data structures
 
@@ -20,7 +34,7 @@ The fundamental data structure in vcs-lisp is the cell.
 
 The cell concept is borrowed directly from [PicoLisp](https://picolisp.com) but resized to live in the world of Atari 2600:
 
-- There are only 128 bytes of RAM available onboard the Atari 2600, so using 1 byte for references is more than adequate to address every possible RAM location.
+- Because there are only 128 bytes of RAM available, using 1 byte for references is more than adequate to address every possible RAM location.
 - Using BCD for numbers, and then limiting them to 3 digits saves a lot of time and space as well
  - Displaying character graphics on the Atari 2600 requires specialized code, so having to deal with only three digits allows us to simplify the display kernel dramatically. 
  - Avoiding expensive conversions that have to be done to convert to/from binary formats further simplifies the code and saves significant time and space.
