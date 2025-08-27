@@ -57,9 +57,9 @@ There are some unused bits in these schemes (very wasteful...)
 - We manipulate the 7th bit of a cell reference to allow operations that operate on cells to manipulate off-heap data.
 - We manipulate the 0th bit of a cell reference to perform operations that reference the car of a cell as if it were the cdr (and vice versa).
 
-### Off-Heap Registers
+### Memory Layout
 
-The following memory locations hold the contents of the Lisp program
+The following memory locations hold the contents of the Lisp program and execution stack
 
 ```
 heap             ds 64 ; the heap contains all program memory, organized into 32 2-byte cells
@@ -69,14 +69,6 @@ repl             ds 1  ; this points to an expression that we want the evaluator
 f0...f2          ds 3  ; there are three user assignable expressions
                        ; each one points to a cell in the heap
                        ; repl mode allows the user to edit these expressions
-accumulator      ds 2  ; a cell holding the result of the last expression
-```
-
-### Stack Execution 
-Expression evaluation relies entirely on the stack, using the following memory locations:
-
-```
-
 accumulator      ds 2 ; the result accumulator
 eval_next        ds 1 ; the next action to take
                       ; if negative, it is a reference to the next expression to evaluate
@@ -86,6 +78,7 @@ eval_next        ds 1 ; the next action to take
 eval_env         ds 1 ; pointer to beginning of stack for calling frame
 eval_frame       ds 1 ; pointer to beginning of stack for current frame```
 
+### Stack Execution
 
 Example: evaluating function call arguments
 --------------------------------------------------
@@ -144,13 +137,14 @@ eval_frame = FP+0  prog list ...(arg1 arg2) ==> replace with (arg2...)
 
 Originally, the cons operation was not implemented and garbage collection only had to deal with users editing expressions, done via depth first traversal of free'd cells. 
 
-With cons came the need to have garbage collection due to the actions of the running program. What's been implemented is an extremely primitive mark/sweep - only without the marking (sweep/sweep?):
+Adding the cons function created the need to do garbage collection based on the actions of a running program. What's been implemented is an extremely primitive mark/sweep - only without the marking (sweep/sweep?). We also only perform GC on program exit back to the editor - which avoids having to look for live references to the heap in the stack.
 
-* We only do a major GC on program exit back to the editor.
-* Walk backwards through the heap, checking each cell to see if any other cell references it, or if it is referenced as a user defined function.
+The algorithm is as follows:
+
+* Walk backwards through the heap, checking each cell to see if any other cell references it, or if it is referenced as a user defined function. 
 * If a reference is found, move on to check the next cell.
 * If no references are found, free the cell and *start the entire process over at the back end of the heap*. 
-* Since this is the Atari 2600 - any time you complete a check/free operation, take a break to draw the screen.
+* Since this is the Atari 2600 - any time we complete a check/free operation, we also take a break to draw the screen.
 * Once the top of the heap has been checked, return control back to the editor.
 
-This method uses a *lot* of cycles but very few instructions and very little RAM.
+This method uses a *lot* of cycles but very few instructions and very little RAM. 
