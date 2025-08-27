@@ -1,4 +1,4 @@
-This tutorial explains how to work with nested expressions. Nested expressions allow you do create complex calculations by feeding the results of one expression to another.
+This tutorial explains how to work with nested expressions. Nested expressions allow you to create complex calculations by feeding the results of one expression to another.
 
 ## Step 1: Creating a nested expression
 
