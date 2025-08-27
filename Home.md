@@ -1,11 +1,10 @@
 Welcome to the vcs-lisp wiki!
 
-__Lisp Programming__ is an implementation of the Lisp programming language for the Atari 2600 (aka the Atari Video Computer System), a second generation home video game console. 
-targets the same 4K cartridge format as , with the following limitations.
+__Lisp Programming__ is an implementation of the Lisp programming language for the Atari 2600. It has some unique characteristics... 
 
- * All code must execute within the machine's native 128 _bytes_ of RAM
- * The VCS has limited support for displaying text or bitmap graphics. All graphics must be drawn line by line ("beam racing"). 
- * ROM size must not exceed the 4K used by Atari's original __Basic Programming__ cartridge.
+ * User programs are executed using the machine's native 128 _bytes_ of RAM. Which is not a lot of RAM.
+ * The VCS has limited support for displaying text or bitmap graphics. All graphics are drawn one line at a time in sync with the graphics hardware ("beam racing"). 
+ * The entire language and development environment is implemented in 4K of ROM, the same amount used by Atari's original __Basic Programming__ cartridge.
 
 This has resulted in a reduced feature set:
  * Programs are limited to just 32 Lisp "cells".
