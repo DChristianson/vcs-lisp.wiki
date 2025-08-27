@@ -76,9 +76,10 @@ eval_next        ds 1 ; the next action to take
                       ; if 2, then execute as a conditional test
                       ; if 3, then execute a sequence in place
 eval_env         ds 1 ; pointer to beginning of stack for calling frame
-eval_frame       ds 1 ; pointer to beginning of stack for current frame```
+eval_frame       ds 1 ; pointer to beginning of stack for current frame
+```
 
-### Stack Execution
+### Stack-based Execution
 
 Example: evaluating function call arguments
 --------------------------------------------------
