@@ -9,7 +9,7 @@ __Lisp Programming__ is an implementation of the Lisp programming language for t
 This has resulted in a reduced feature set:
  * Programs are limited to just 32 Lisp "cells".
  * Stack height is limited to just about 32 bytes. Tail recursion optimization allows programs to recurse infinitely.
- * A custom Lisp notation was developed to match machine's display constraints.
+ * A custom Lisp notation was developed to match the Atari's display constraints.
  * List creation is supported - but fully automatic garbage collection is not.
  * Passing of functions as arguments is supported - but closures are not.
 
