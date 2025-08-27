@@ -79,10 +79,11 @@ eval_env         ds 1 ; pointer to beginning of stack for calling frame
 eval_frame       ds 1 ; pointer to beginning of stack for current frame
 ```
 
-### Stack-based Execution
+### Execution Examples
 
-Example: evaluating function call arguments
---------------------------------------------------
+```
+Example: evaluating function call arguments prior to calling the function itself
+--------------------------------------------------------------------------------
 eval_next  = pointer to args that haven't been evaluated ...(arg2 arg3)
 eval_env   = FP+2/+3 previous eval_next
              FP+1/+2 previous eval_frame
@@ -94,8 +95,8 @@ eval_frame = FP+0    function symbol
              FP-4    arg1 msb / car
         SP = FP-5    ... top of stack
 
-Example: evaluating a function call
---------------------------------------------------
+Example: evaluating a function call after all arguments have been evaluated
+---------------------------------------------------------------------------
 eval_next  = #1 (return - when done, return value to calling frame)
 eval_env   = FP+2  previous eval_next
              FP+1  previous eval_frame
