@@ -1,18 +1,18 @@
 ### Design Constraints
 
-VCS Lisp was built to fit within the design constraints of early Atari 2600 cartridges (i.e. without the benefit of having additional RAM or ROM built into the cartridge)
+VCS Lisp was built to fit within the design constraints of early Atari 2600 cartridges.
 
  * User programs must execute using the machine's native 128 _bytes_ of RAM. 
  * The VCS has limited support for displaying text or bitmap graphics. All graphics must be drawn one line at a time in sync with the graphics hardware ("beam racing"). 
  * The entire language and development environment had to be implemented in 4K of ROM, the same amount used by Atari's original __Basic Programming__ cartridge.
 
-This has resulted in a reduced feature set:
+Features:
 
- * Programs are limited to just 32 Lisp "cells".
- * Stack height is limited to just about 32 bytes. Tail recursion optimization allows programs to recurse infinitely.
- * A custom Lisp notation was developed to match the Atari's display constraints.
+ * Heap size of 64 bytes (organized into 32 "cells").
+ * Stack height of ~32 bytes.
+ * Tail recursion optimization allows programs to recurse infinitely.
  * List creation is supported - but fully automatic garbage collection is not.
- * Passing of functions as arguments is supported - but closures are not.
+ * Functions can be passed as arguments - but closures are not.
 
 ### Data structures
 
