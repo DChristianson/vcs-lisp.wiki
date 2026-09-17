@@ -1,4 +1,4 @@
-Game modes are selecting using the console SELECT switch.
+Game modes are selected using the console SELECT switch.
 
 Calc mode is the simplest mode - it just displays the results of evaluating an expression.
 
